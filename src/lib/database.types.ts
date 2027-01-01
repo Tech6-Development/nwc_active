@@ -125,14 +125,14 @@ isOneToOne: false
                   ]
                 },"events": {
                   Row: {
-                    "created_at": string,"created_by": string | null,"ends_at": string | null,"home_away": Database["public"]['Enums']["home_away"] | null,"id": string,"location_text": string | null,"notes": string | null,"opponent": string | null,"source": string,"source_id": string | null,"starts_at": string,"status": Database["public"]['Enums']["event_status"],"team_id": string,"title": string | null,"type": Database["public"]['Enums']["event_type"],"updated_at": string,"venue_id": string | null
+                    "created_at": string,"created_by": string | null,"ends_at": string | null,"home_away": Database["public"]['Enums']["home_away"] | null,"id": string,"location_text": string | null,"notes": string | null,"opponent": string | null,"source": string,"source_id": string | null,"starts_at": string,"status": Database["public"]['Enums']["event_status"],"team_id": string,"time_tbd": boolean,"title": string | null,"type": Database["public"]['Enums']["event_type"],"updated_at": string,"venue_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"created_by"?: string | null,"ends_at"?: string | null,"home_away"?: Database["public"]['Enums']["home_away"] | null,"id"?: string,"location_text"?: string | null,"notes"?: string | null,"opponent"?: string | null,"source"?: string,"source_id"?: string | null,"starts_at": string,"status"?: Database["public"]['Enums']["event_status"],"team_id": string,"title"?: string | null,"type"?: Database["public"]['Enums']["event_type"],"updated_at"?: string,"venue_id"?: string | null
+                    "created_at"?: string,"created_by"?: string | null,"ends_at"?: string | null,"home_away"?: Database["public"]['Enums']["home_away"] | null,"id"?: string,"location_text"?: string | null,"notes"?: string | null,"opponent"?: string | null,"source"?: string,"source_id"?: string | null,"starts_at": string,"status"?: Database["public"]['Enums']["event_status"],"team_id": string,"time_tbd"?: boolean,"title"?: string | null,"type"?: Database["public"]['Enums']["event_type"],"updated_at"?: string,"venue_id"?: string | null
                   }
                   Update: {
-                    "created_at"?: string,"created_by"?: string | null,"ends_at"?: string | null,"home_away"?: Database["public"]['Enums']["home_away"] | null,"id"?: string,"location_text"?: string | null,"notes"?: string | null,"opponent"?: string | null,"source"?: string,"source_id"?: string | null,"starts_at"?: string,"status"?: Database["public"]['Enums']["event_status"],"team_id"?: string,"title"?: string | null,"type"?: Database["public"]['Enums']["event_type"],"updated_at"?: string,"venue_id"?: string | null
+                    "created_at"?: string,"created_by"?: string | null,"ends_at"?: string | null,"home_away"?: Database["public"]['Enums']["home_away"] | null,"id"?: string,"location_text"?: string | null,"notes"?: string | null,"opponent"?: string | null,"source"?: string,"source_id"?: string | null,"starts_at"?: string,"status"?: Database["public"]['Enums']["event_status"],"team_id"?: string,"time_tbd"?: boolean,"title"?: string | null,"type"?: Database["public"]['Enums']["event_type"],"updated_at"?: string,"venue_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -399,14 +399,14 @@ isOneToOne: false
                   ]
                 },"teams": {
                   Row: {
-                    "category": Database["public"]['Enums']["team_category"],"created_at": string,"family_id": string | null,"gender": string | null,"id": string,"is_active": boolean,"level": string | null,"name": string,"org_id": string,"season_id": string | null
+                    "category": Database["public"]['Enums']["team_category"],"created_at": string,"family_id": string | null,"gender": string | null,"id": string,"import_key": string | null,"is_active": boolean,"level": string | null,"name": string,"org_id": string,"season_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "category"?: Database["public"]['Enums']["team_category"],"created_at"?: string,"family_id"?: string | null,"gender"?: string | null,"id"?: string,"is_active"?: boolean,"level"?: string | null,"name": string,"org_id": string,"season_id"?: string | null
+                    "category"?: Database["public"]['Enums']["team_category"],"created_at"?: string,"family_id"?: string | null,"gender"?: string | null,"id"?: string,"import_key"?: string | null,"is_active"?: boolean,"level"?: string | null,"name": string,"org_id": string,"season_id"?: string | null
                   }
                   Update: {
-                    "category"?: Database["public"]['Enums']["team_category"],"created_at"?: string,"family_id"?: string | null,"gender"?: string | null,"id"?: string,"is_active"?: boolean,"level"?: string | null,"name"?: string,"org_id"?: string,"season_id"?: string | null
+                    "category"?: Database["public"]['Enums']["team_category"],"created_at"?: string,"family_id"?: string | null,"gender"?: string | null,"id"?: string,"import_key"?: string | null,"is_active"?: boolean,"level"?: string | null,"name"?: string,"org_id"?: string,"season_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -431,14 +431,14 @@ isOneToOne: false
                   ]
                 },"venues": {
                   Row: {
-                    "address": string | null,"created_at": string,"family_id": string | null,"id": string,"latitude": number | null,"longitude": number | null,"name": string,"org_id": string
+                    "address": string | null,"created_at": string,"family_id": string | null,"id": string,"import_key": string | null,"latitude": number | null,"longitude": number | null,"name": string,"org_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "address"?: string | null,"created_at"?: string,"family_id"?: string | null,"id"?: string,"latitude"?: number | null,"longitude"?: number | null,"name": string,"org_id": string
+                    "address"?: string | null,"created_at"?: string,"family_id"?: string | null,"id"?: string,"import_key"?: string | null,"latitude"?: number | null,"longitude"?: number | null,"name": string,"org_id": string
                   }
                   Update: {
-                    "address"?: string | null,"created_at"?: string,"family_id"?: string | null,"id"?: string,"latitude"?: number | null,"longitude"?: number | null,"name"?: string,"org_id"?: string
+                    "address"?: string | null,"created_at"?: string,"family_id"?: string | null,"id"?: string,"import_key"?: string | null,"latitude"?: number | null,"longitude"?: number | null,"name"?: string,"org_id"?: string
                   }
                   Relationships: [
                     {
