@@ -487,7 +487,7 @@ isOneToOne: false
                            }
           }
           Enums: {
-            "event_change_type": "created"|"time"|"place"|"cancelled"|"postponed"|"details","event_status": "scheduled"|"completed"|"cancelled"|"postponed","event_type": "game"|"performance"|"production"|"other","family_role": "owner"|"member","home_away": "home"|"away"|"neutral","result_outcome": "win"|"loss"|"tie","rsvp_status": "going"|"maybe"|"not_going","team_category": "sport"|"arts"|"activity"
+            "event_change_type": "created"|"time"|"place"|"cancelled"|"postponed"|"details","event_status": "scheduled"|"tbd"|"completed"|"cancelled"|"postponed","event_type": "game"|"match"|"tournament"|"performance"|"production"|"other","family_role": "owner"|"member","home_away": "home"|"away"|"neutral","result_outcome": "win"|"loss"|"tie","rsvp_status": "going"|"maybe"|"not_going","team_category": "sport"|"arts"|"activity"
           }
           CompositeTypes: {
             [_ in never]: never
@@ -607,7 +607,7 @@ export const Constants = {
           }
         },"public": {
           Enums: {
-            "event_change_type": ["created", "time", "place", "cancelled", "postponed", "details"],"event_status": ["scheduled", "completed", "cancelled", "postponed"],"event_type": ["game", "performance", "production", "other"],"family_role": ["owner", "member"],"home_away": ["home", "away", "neutral"],"result_outcome": ["win", "loss", "tie"],"rsvp_status": ["going", "maybe", "not_going"],"team_category": ["sport", "arts", "activity"]
+            "event_change_type": ["created", "time", "place", "cancelled", "postponed", "details"],"event_status": ["scheduled", "tbd", "completed", "cancelled", "postponed"],"event_type": ["game", "match", "tournament", "performance", "production", "other"],"family_role": ["owner", "member"],"home_away": ["home", "away", "neutral"],"result_outcome": ["win", "loss", "tie"],"rsvp_status": ["going", "maybe", "not_going"],"team_category": ["sport", "arts", "activity"]
           }
         }
 } as const
